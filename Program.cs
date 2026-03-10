@@ -7,7 +7,9 @@ namespace arnas
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello World"); // commit 1
+            Console.WriteLine("Hello World");
+
+            Console.WriteLine("1st commit");
         }
     }
 }
