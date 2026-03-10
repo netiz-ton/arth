@@ -10,6 +10,8 @@ namespace arnas
             Console.WriteLine("Hello World");
 
             Console.WriteLine("1st commit");
+
+            Console.WriteLine("2nd commit and new branch feature");
         }
     }
 }
